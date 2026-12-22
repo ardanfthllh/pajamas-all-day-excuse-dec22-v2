@@ -22,4 +22,5 @@ MAKEFUN_OUTPUT_DIR=output python3 main.py
 This writes `entry.txt` (the line above plus a trailing
 newline, UTF-8) into the output folder. The script uses only
 the Python standard library, makes no network calls, and
-produces byte-identical output on every run.
+produces byte-identical output on every run. Validated locally
+twice against the exact entry text plus one trailing newline.
